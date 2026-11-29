@@ -7,8 +7,7 @@ from ecommerce_consumer_behaviour_ml import (
 
 st.set_page_config(page_title="E-commerce Consumer Behaviour ML", layout="wide")
 st.title("Predicting E-commerce Consumer Behaviour using Machine Learning")
-st.caption("Principles of Management and Economics | RV College of Engineering | "
-           "Data shown is simulated - replace with real survey/price data.")
+
 
 @st.cache_data
 def load():
